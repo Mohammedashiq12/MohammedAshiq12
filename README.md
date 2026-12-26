@@ -4,9 +4,9 @@
 
 # Mohammed Ashiq
 
-**Software Developer · Applied AI**
+**Software Developer | Backend Engineering | Applied AI**
 
-Building practical software through backend engineering, modern web technologies, and applied AI.
+Building practical software applications with backend technologies, modern web development, and AI-powered systems.
 
 [Portfolio](https://mohammedashiq.vercel.app) · [GitHub](https://github.com/Mohammedashiq12)
 
@@ -15,38 +15,44 @@ Building practical software through backend engineering, modern web technologies
 ## About
 
 - Final-year B.E. Computer Science student specializing in AI & ML.
-- Focused on software development and practical AI applications.
-- Experience building full-stack applications and integrating AI systems.
-- Interested in software engineering, product development, and applied AI.
+- Focused on software development, backend engineering, and practical AI applications.
+- Hands-on experience building full-stack applications, REST APIs, and AI-integrated systems.
+- Interested in developing useful products by combining software engineering and applied AI.
 
 ## Featured Projects
 
 ### VISTA
-**Offline Visual Understanding & Voice Narration**
+**Offline Visual Understanding System for Image and Video Analysis**
 
-- Developed an offline system for image and video understanding.
-- Integrates visual analysis with multilingual voice narration.
-- Designed with accessibility and local processing in mind.
+- Developed an offline visual understanding system for analysing images and videos.
+- Integrated Florence-2 for visual analysis and voice narration for accessible content understanding.
+- Supports image uploads, video uploads, and live camera input with local processing.
+- Includes multilingual narration in English, Hindi, and Kannada.
 
-`Python` `Flask` `React` `Florence-2` `Computer Vision` `TTS`
+`Python` `Flask` `React` `Florence-2` `Computer Vision` `Speech Processing`
 
 [View Repository](https://github.com/Mohammedashiq12/major-project)
 
 ### Doctify
-**Healthcare Workflow Management**
+**Healthcare Workflow Management Application**
 
-- Full-stack application supporting doctor and patient workflows.
-- Includes backend APIs and structured data management.
+- Developed a full-stack application supporting doctor and patient workflows.
+- Built backend APIs using FastAPI and integrated PostgreSQL for structured data management.
+- Focused on connecting application workflows with backend services.
 
-`React` `FastAPI` `PostgreSQL`
+`React` `FastAPI` `PostgreSQL` `Python`
 
-### Fake News Detection
-**Machine Learning & NLP**
+### Fake News Predictor
+**Machine Learning-Based News Classification and Verification**
 
-- Machine learning project focused on detecting potentially misleading news.
-- Applies NLP techniques to analyse textual content.
+- Developed a news classification application using TF-IDF and four machine learning models.
+- Implemented majority-voting to compare model predictions.
+- Integrated multiple news APIs and Google Fact Check API to cross-reference news claims.
+- Added Gemini API-based analysis for additional credibility insights.
 
-`Python` `Machine Learning` `NLP`
+`Python` `Scikit-learn` `CatBoost` `NLP` `Streamlit` `Gemini API`
+
+[View Repository](https://github.com/Mohammedashiq12/Fake-News-Predictor)
 
 ## Technical Skills
 
@@ -54,7 +60,7 @@ Building practical software through backend engineering, modern web technologies
 |---|---|
 | Languages | Python, JavaScript, TypeScript, SQL, C++ |
 | Frontend | React, HTML, CSS |
-| Backend | Flask, FastAPI |
+| Backend | FastAPI, Flask, REST APIs |
 | AI / ML | Machine Learning, NLP, GenAI, Computer Vision, PyTorch |
 | Database | PostgreSQL |
 | Tools | Git, GitHub, Docker |
